@@ -1,0 +1,2370 @@
+{
+  "per_camera": {
+    "0,0,0": {
+      "arms": {
+        "tiny:runs/cotrain/seed5/A/latest.pt": {
+          "successes": 89,
+          "episodes": 100,
+          "rate": 0.89,
+          "wilson95": [
+            0.8136870349691969,
+            0.9374580364293543
+          ],
+          "modal_cost": 0.048317874715269604
+        },
+        "tiny:runs/cotrain/seed5/V/latest.pt": {
+          "successes": 95,
+          "episodes": 100,
+          "rate": 0.95,
+          "wilson95": [
+            0.8882495307680808,
+            0.9784563208456319
+          ],
+          "modal_cost": 0.048317874715269604
+        },
+        "tiny:runs/cotrain/seed5/E/latest.pt": {
+          "successes": 94,
+          "episodes": 100,
+          "rate": 0.94,
+          "wilson95": [
+            0.8752318455410406,
+            0.9722138760368118
+          ],
+          "modal_cost": 0.048317874715269604
+        }
+      },
+      "per_task": {
+        "0": {
+          "task_text": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 8,
+            "episodes": 10,
+            "wilson95": [
+              0.49016247153664183,
+              0.9433178485456247
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 9,
+            "episodes": 10,
+            "wilson95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 9,
+            "episodes": 10,
+            "wilson95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          }
+        },
+        "1": {
+          "task_text": "pick up the black bowl next to the ramekin and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 9,
+            "episodes": 10,
+            "wilson95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          }
+        },
+        "2": {
+          "task_text": "pick up the black bowl from table center and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 9,
+            "episodes": 10,
+            "wilson95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          }
+        },
+        "3": {
+          "task_text": "pick up the black bowl on the cookie box and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          }
+        },
+        "4": {
+          "task_text": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 8,
+            "episodes": 10,
+            "wilson95": [
+              0.49016247153664183,
+              0.9433178485456247
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 9,
+            "episodes": 10,
+            "wilson95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 8,
+            "episodes": 10,
+            "wilson95": [
+              0.49016247153664183,
+              0.9433178485456247
+            ]
+          }
+        },
+        "5": {
+          "task_text": "pick up the black bowl on the ramekin and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 5,
+            "episodes": 10,
+            "wilson95": [
+              0.236593090512564,
+              0.7634069094874361
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 9,
+            "episodes": 10,
+            "wilson95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 8,
+            "episodes": 10,
+            "wilson95": [
+              0.49016247153664183,
+              0.9433178485456247
+            ]
+          }
+        },
+        "6": {
+          "task_text": "pick up the black bowl next to the cookie box and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          }
+        },
+        "7": {
+          "task_text": "pick up the black bowl on the stove and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          }
+        },
+        "8": {
+          "task_text": "pick up the black bowl next to the plate and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 9,
+            "episodes": 10,
+            "wilson95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 9,
+            "episodes": 10,
+            "wilson95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          }
+        },
+        "9": {
+          "task_text": "pick up the black bowl on the wooden cabinet and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 9,
+            "episodes": 10,
+            "wilson95": [
+              0.5958499732047615,
+              0.9821237869049271
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 10,
+            "episodes": 10,
+            "wilson95": [
+              0.7224672001371107,
+              0.9999999999999999
+            ]
+          }
+        }
+      },
+      "paired": {
+        "tiny:runs/cotrain/seed5/A/latest.pt vs tiny:runs/cotrain/seed5/V/latest.pt": {
+          "arm_a": "tiny:runs/cotrain/seed5/A/latest.pt",
+          "arm_b": "tiny:runs/cotrain/seed5/V/latest.pt",
+          "table": {
+            "both_succeed": 87,
+            "only_a": 2,
+            "only_b": 8,
+            "both_fail": 3
+          },
+          "complete_pairs": 100,
+          "incomplete_pairs": 0,
+          "rate_difference_a_minus_b": -0.06,
+          "paired_normal95": [
+            -0.12116133987209154,
+            0.001161339872091549
+          ],
+          "per_task": {
+            "8": {
+              "both_succeed": 8,
+              "only_a": 1,
+              "only_b": 1,
+              "both_fail": 0
+            },
+            "7": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "2": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "3": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "5": {
+              "both_succeed": 5,
+              "only_a": 0,
+              "only_b": 4,
+              "both_fail": 1
+            },
+            "1": {
+              "both_succeed": 9,
+              "only_a": 1,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "0": {
+              "both_succeed": 8,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 1
+            },
+            "9": {
+              "both_succeed": 9,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 0
+            },
+            "6": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "4": {
+              "both_succeed": 8,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 1
+            }
+          },
+          "mcnemar_exact_p": 0.109375,
+          "seed_averaged": {
+            "complete_starts": 100,
+            "incomplete_starts": 0,
+            "rate_difference_a_minus_b": -0.06,
+            "cluster_robust95": [
+              -0.1184359098119945,
+              -0.0015640901880054972
+            ]
+          },
+          "equal_task_effect": {
+            "complete_starts": 100,
+            "equal_task_mean": -0.060000000000000005,
+            "paired95": [
+              -0.1184359098119945,
+              -0.001564090188005511
+            ]
+          }
+        },
+        "tiny:runs/cotrain/seed5/A/latest.pt vs tiny:runs/cotrain/seed5/E/latest.pt": {
+          "arm_a": "tiny:runs/cotrain/seed5/A/latest.pt",
+          "arm_b": "tiny:runs/cotrain/seed5/E/latest.pt",
+          "table": {
+            "both_succeed": 87,
+            "only_a": 2,
+            "only_b": 7,
+            "both_fail": 4
+          },
+          "complete_pairs": 100,
+          "incomplete_pairs": 0,
+          "rate_difference_a_minus_b": -0.05,
+          "paired_normal95": [
+            -0.10826966222103519,
+            0.008269662221035187
+          ],
+          "per_task": {
+            "8": {
+              "both_succeed": 9,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 0
+            },
+            "7": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "2": {
+              "both_succeed": 9,
+              "only_a": 1,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "3": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "5": {
+              "both_succeed": 5,
+              "only_a": 0,
+              "only_b": 3,
+              "both_fail": 2
+            },
+            "1": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "0": {
+              "both_succeed": 8,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 1
+            },
+            "9": {
+              "both_succeed": 9,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 0
+            },
+            "6": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "4": {
+              "both_succeed": 7,
+              "only_a": 1,
+              "only_b": 1,
+              "both_fail": 1
+            }
+          },
+          "mcnemar_exact_p": 0.1796875,
+          "seed_averaged": {
+            "complete_starts": 100,
+            "incomplete_starts": 0,
+            "rate_difference_a_minus_b": -0.05,
+            "cluster_robust95": [
+              -0.10732976733096186,
+              0.007329767330961863
+            ]
+          },
+          "equal_task_effect": {
+            "complete_starts": 100,
+            "equal_task_mean": -0.05,
+            "paired95": [
+              -0.10732976733096186,
+              0.007329767330961863
+            ]
+          }
+        },
+        "tiny:runs/cotrain/seed5/V/latest.pt vs tiny:runs/cotrain/seed5/E/latest.pt": {
+          "arm_a": "tiny:runs/cotrain/seed5/V/latest.pt",
+          "arm_b": "tiny:runs/cotrain/seed5/E/latest.pt",
+          "table": {
+            "both_succeed": 92,
+            "only_a": 3,
+            "only_b": 2,
+            "both_fail": 3
+          },
+          "complete_pairs": 100,
+          "incomplete_pairs": 0,
+          "rate_difference_a_minus_b": 0.01,
+          "paired_normal95": [
+            -0.034003654577337276,
+            0.05400365457733728
+          ],
+          "per_task": {
+            "8": {
+              "both_succeed": 9,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 0
+            },
+            "7": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "2": {
+              "both_succeed": 9,
+              "only_a": 1,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "3": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "5": {
+              "both_succeed": 8,
+              "only_a": 1,
+              "only_b": 0,
+              "both_fail": 1
+            },
+            "1": {
+              "both_succeed": 9,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 0
+            },
+            "0": {
+              "both_succeed": 9,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 1
+            },
+            "9": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "6": {
+              "both_succeed": 10,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "4": {
+              "both_succeed": 8,
+              "only_a": 1,
+              "only_b": 0,
+              "both_fail": 1
+            }
+          },
+          "mcnemar_exact_p": 1.0,
+          "seed_averaged": {
+            "complete_starts": 100,
+            "incomplete_starts": 0,
+            "rate_difference_a_minus_b": 0.01,
+            "cluster_robust95": [
+              -0.03382693235899588,
+              0.05382693235899588
+            ]
+          },
+          "equal_task_effect": {
+            "complete_starts": 100,
+            "equal_task_mean": 0.01,
+            "paired95": [
+              -0.03382693235899588,
+              0.05382693235899588
+            ]
+          }
+        }
+      },
+      "co_located_jobs": 100,
+      "settled_jobs_checked": 100,
+      "settled_mismatches": 0,
+      "modal_cost": 0.1449536241458088,
+      "per_replicate": {
+        "0": {
+          "noise_seed": 13719567375832735406,
+          "arms": {
+            "tiny:runs/cotrain/seed5/A/latest.pt": {
+              "successes": 89,
+              "episodes": 100,
+              "rate": 0.89,
+              "wilson95": [
+                0.8136870349691969,
+                0.9374580364293543
+              ],
+              "modal_cost": 0.048317874715269604
+            },
+            "tiny:runs/cotrain/seed5/V/latest.pt": {
+              "successes": 95,
+              "episodes": 100,
+              "rate": 0.95,
+              "wilson95": [
+                0.8882495307680808,
+                0.9784563208456319
+              ],
+              "modal_cost": 0.048317874715269604
+            },
+            "tiny:runs/cotrain/seed5/E/latest.pt": {
+              "successes": 94,
+              "episodes": 100,
+              "rate": 0.94,
+              "wilson95": [
+                0.8752318455410406,
+                0.9722138760368118
+              ],
+              "modal_cost": 0.048317874715269604
+            }
+          },
+          "per_task": {
+            "0": {
+              "task_text": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 8,
+                "episodes": 10,
+                "wilson95": [
+                  0.49016247153664183,
+                  0.9433178485456247
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 9,
+                "episodes": 10,
+                "wilson95": [
+                  0.5958499732047615,
+                  0.9821237869049271
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 9,
+                "episodes": 10,
+                "wilson95": [
+                  0.5958499732047615,
+                  0.9821237869049271
+                ]
+              }
+            },
+            "1": {
+              "task_text": "pick up the black bowl next to the ramekin and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 9,
+                "episodes": 10,
+                "wilson95": [
+                  0.5958499732047615,
+                  0.9821237869049271
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              }
+            },
+            "2": {
+              "task_text": "pick up the black bowl from table center and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 9,
+                "episodes": 10,
+                "wilson95": [
+                  0.5958499732047615,
+                  0.9821237869049271
+                ]
+              }
+            },
+            "3": {
+              "task_text": "pick up the black bowl on the cookie box and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              }
+            },
+            "4": {
+              "task_text": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 8,
+                "episodes": 10,
+                "wilson95": [
+                  0.49016247153664183,
+                  0.9433178485456247
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 9,
+                "episodes": 10,
+                "wilson95": [
+                  0.5958499732047615,
+                  0.9821237869049271
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 8,
+                "episodes": 10,
+                "wilson95": [
+                  0.49016247153664183,
+                  0.9433178485456247
+                ]
+              }
+            },
+            "5": {
+              "task_text": "pick up the black bowl on the ramekin and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 5,
+                "episodes": 10,
+                "wilson95": [
+                  0.236593090512564,
+                  0.7634069094874361
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 9,
+                "episodes": 10,
+                "wilson95": [
+                  0.5958499732047615,
+                  0.9821237869049271
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 8,
+                "episodes": 10,
+                "wilson95": [
+                  0.49016247153664183,
+                  0.9433178485456247
+                ]
+              }
+            },
+            "6": {
+              "task_text": "pick up the black bowl next to the cookie box and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              }
+            },
+            "7": {
+              "task_text": "pick up the black bowl on the stove and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              }
+            },
+            "8": {
+              "task_text": "pick up the black bowl next to the plate and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 9,
+                "episodes": 10,
+                "wilson95": [
+                  0.5958499732047615,
+                  0.9821237869049271
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 9,
+                "episodes": 10,
+                "wilson95": [
+                  0.5958499732047615,
+                  0.9821237869049271
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              }
+            },
+            "9": {
+              "task_text": "pick up the black bowl on the wooden cabinet and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 9,
+                "episodes": 10,
+                "wilson95": [
+                  0.5958499732047615,
+                  0.9821237869049271
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 10,
+                "episodes": 10,
+                "wilson95": [
+                  0.7224672001371107,
+                  0.9999999999999999
+                ]
+              }
+            }
+          },
+          "paired": {
+            "tiny:runs/cotrain/seed5/A/latest.pt vs tiny:runs/cotrain/seed5/V/latest.pt": {
+              "arm_a": "tiny:runs/cotrain/seed5/A/latest.pt",
+              "arm_b": "tiny:runs/cotrain/seed5/V/latest.pt",
+              "table": {
+                "both_succeed": 87,
+                "only_a": 2,
+                "only_b": 8,
+                "both_fail": 3
+              },
+              "complete_pairs": 100,
+              "incomplete_pairs": 0,
+              "rate_difference_a_minus_b": -0.06,
+              "paired_normal95": [
+                -0.12116133987209154,
+                0.001161339872091549
+              ],
+              "per_task": {
+                "8": {
+                  "both_succeed": 8,
+                  "only_a": 1,
+                  "only_b": 1,
+                  "both_fail": 0
+                },
+                "7": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "2": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "3": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "5": {
+                  "both_succeed": 5,
+                  "only_a": 0,
+                  "only_b": 4,
+                  "both_fail": 1
+                },
+                "1": {
+                  "both_succeed": 9,
+                  "only_a": 1,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "0": {
+                  "both_succeed": 8,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 1
+                },
+                "9": {
+                  "both_succeed": 9,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 0
+                },
+                "6": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "4": {
+                  "both_succeed": 8,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 1
+                }
+              },
+              "mcnemar_exact_p": 0.109375
+            },
+            "tiny:runs/cotrain/seed5/A/latest.pt vs tiny:runs/cotrain/seed5/E/latest.pt": {
+              "arm_a": "tiny:runs/cotrain/seed5/A/latest.pt",
+              "arm_b": "tiny:runs/cotrain/seed5/E/latest.pt",
+              "table": {
+                "both_succeed": 87,
+                "only_a": 2,
+                "only_b": 7,
+                "both_fail": 4
+              },
+              "complete_pairs": 100,
+              "incomplete_pairs": 0,
+              "rate_difference_a_minus_b": -0.05,
+              "paired_normal95": [
+                -0.10826966222103519,
+                0.008269662221035187
+              ],
+              "per_task": {
+                "8": {
+                  "both_succeed": 9,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 0
+                },
+                "7": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "2": {
+                  "both_succeed": 9,
+                  "only_a": 1,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "3": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "5": {
+                  "both_succeed": 5,
+                  "only_a": 0,
+                  "only_b": 3,
+                  "both_fail": 2
+                },
+                "1": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "0": {
+                  "both_succeed": 8,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 1
+                },
+                "9": {
+                  "both_succeed": 9,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 0
+                },
+                "6": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "4": {
+                  "both_succeed": 7,
+                  "only_a": 1,
+                  "only_b": 1,
+                  "both_fail": 1
+                }
+              },
+              "mcnemar_exact_p": 0.1796875
+            },
+            "tiny:runs/cotrain/seed5/V/latest.pt vs tiny:runs/cotrain/seed5/E/latest.pt": {
+              "arm_a": "tiny:runs/cotrain/seed5/V/latest.pt",
+              "arm_b": "tiny:runs/cotrain/seed5/E/latest.pt",
+              "table": {
+                "both_succeed": 92,
+                "only_a": 3,
+                "only_b": 2,
+                "both_fail": 3
+              },
+              "complete_pairs": 100,
+              "incomplete_pairs": 0,
+              "rate_difference_a_minus_b": 0.01,
+              "paired_normal95": [
+                -0.034003654577337276,
+                0.05400365457733728
+              ],
+              "per_task": {
+                "8": {
+                  "both_succeed": 9,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 0
+                },
+                "7": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "2": {
+                  "both_succeed": 9,
+                  "only_a": 1,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "3": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "5": {
+                  "both_succeed": 8,
+                  "only_a": 1,
+                  "only_b": 0,
+                  "both_fail": 1
+                },
+                "1": {
+                  "both_succeed": 9,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 0
+                },
+                "0": {
+                  "both_succeed": 9,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 1
+                },
+                "9": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "6": {
+                  "both_succeed": 10,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "4": {
+                  "both_succeed": 8,
+                  "only_a": 1,
+                  "only_b": 0,
+                  "both_fail": 1
+                }
+              },
+              "mcnemar_exact_p": 1.0
+            }
+          },
+          "co_located_jobs": 100,
+          "settled_jobs_checked": 100,
+          "settled_mismatches": 0,
+          "modal_cost": 0.1449536241458088
+        }
+      }
+    },
+    "0.061,0,0": {
+      "arms": {
+        "tiny:runs/cotrain/seed5/A/latest.pt": {
+          "successes": 144,
+          "episodes": 200,
+          "rate": 0.72,
+          "wilson95": [
+            0.6540769541334929,
+            0.7776311022605097
+          ],
+          "modal_cost": 0.10508868578334779
+        },
+        "tiny:runs/cotrain/seed5/V/latest.pt": {
+          "successes": 177,
+          "episodes": 200,
+          "rate": 0.885,
+          "wilson95": [
+            0.8333528310151243,
+            0.9221362676743804
+          ],
+          "modal_cost": 0.10508868578334779
+        },
+        "tiny:runs/cotrain/seed5/E/latest.pt": {
+          "successes": 150,
+          "episodes": 200,
+          "rate": 0.75,
+          "wilson95": [
+            0.6856590168795417,
+            0.8049183199318249
+          ],
+          "modal_cost": 0.10508868578334779
+        }
+      },
+      "per_task": {
+        "0": {
+          "task_text": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 13,
+            "episodes": 20,
+            "wilson95": [
+              0.43285427668523624,
+              0.818808175898918
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 14,
+            "episodes": 20,
+            "wilson95": [
+              0.4810271816464765,
+              0.8545227551323956
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 14,
+            "episodes": 20,
+            "wilson95": [
+              0.4810271816464765,
+              0.8545227551323956
+            ]
+          }
+        },
+        "1": {
+          "task_text": "pick up the black bowl next to the ramekin and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 17,
+            "episodes": 20,
+            "wilson95": [
+              0.6395811352592431,
+              0.9476312541037835
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 20,
+            "episodes": 20,
+            "wilson95": [
+              0.8388748419471806,
+              1.0
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 20,
+            "episodes": 20,
+            "wilson95": [
+              0.8388748419471806,
+              1.0
+            ]
+          }
+        },
+        "2": {
+          "task_text": "pick up the black bowl from table center and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 18,
+            "episodes": 20,
+            "wilson95": [
+              0.6989663547715128,
+              0.9721335187862319
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 19,
+            "episodes": 20,
+            "wilson95": [
+              0.763868806553258,
+              0.9911185511992047
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 20,
+            "episodes": 20,
+            "wilson95": [
+              0.8388748419471806,
+              1.0
+            ]
+          }
+        },
+        "3": {
+          "task_text": "pick up the black bowl on the cookie box and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 19,
+            "episodes": 20,
+            "wilson95": [
+              0.763868806553258,
+              0.9911185511992047
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 20,
+            "episodes": 20,
+            "wilson95": [
+              0.8388748419471806,
+              1.0
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 19,
+            "episodes": 20,
+            "wilson95": [
+              0.763868806553258,
+              0.9911185511992047
+            ]
+          }
+        },
+        "4": {
+          "task_text": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 7,
+            "episodes": 20,
+            "wilson95": [
+              0.18119182410108206,
+              0.5671457233147638
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 16,
+            "episodes": 20,
+            "wilson95": [
+              0.5839825677481064,
+              0.919342337420202
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 7,
+            "episodes": 20,
+            "wilson95": [
+              0.18119182410108206,
+              0.5671457233147638
+            ]
+          }
+        },
+        "5": {
+          "task_text": "pick up the black bowl on the ramekin and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 8,
+            "episodes": 20,
+            "wilson95": [
+              0.21880653237281705,
+              0.6134184992377469
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 14,
+            "episodes": 20,
+            "wilson95": [
+              0.4810271816464765,
+              0.8545227551323956
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 11,
+            "episodes": 20,
+            "wilson95": [
+              0.34208534245034233,
+              0.7418021417443759
+            ]
+          }
+        },
+        "6": {
+          "task_text": "pick up the black bowl next to the cookie box and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 20,
+            "episodes": 20,
+            "wilson95": [
+              0.8388748419471806,
+              1.0
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 20,
+            "episodes": 20,
+            "wilson95": [
+              0.8388748419471806,
+              1.0
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 20,
+            "episodes": 20,
+            "wilson95": [
+              0.8388748419471806,
+              1.0
+            ]
+          }
+        },
+        "7": {
+          "task_text": "pick up the black bowl on the stove and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 19,
+            "episodes": 20,
+            "wilson95": [
+              0.763868806553258,
+              0.9911185511992047
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 20,
+            "episodes": 20,
+            "wilson95": [
+              0.8388748419471806,
+              1.0
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 19,
+            "episodes": 20,
+            "wilson95": [
+              0.763868806553258,
+              0.9911185511992047
+            ]
+          }
+        },
+        "8": {
+          "task_text": "pick up the black bowl next to the plate and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 13,
+            "episodes": 20,
+            "wilson95": [
+              0.43285427668523624,
+              0.818808175898918
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 18,
+            "episodes": 20,
+            "wilson95": [
+              0.6989663547715128,
+              0.9721335187862319
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 13,
+            "episodes": 20,
+            "wilson95": [
+              0.43285427668523624,
+              0.818808175898918
+            ]
+          }
+        },
+        "9": {
+          "task_text": "pick up the black bowl on the wooden cabinet and place it on the plate",
+          "tiny:runs/cotrain/seed5/A/latest.pt": {
+            "successes": 10,
+            "episodes": 20,
+            "wilson95": [
+              0.2992980081982123,
+              0.7007019918017877
+            ]
+          },
+          "tiny:runs/cotrain/seed5/V/latest.pt": {
+            "successes": 16,
+            "episodes": 20,
+            "wilson95": [
+              0.5839825677481064,
+              0.919342337420202
+            ]
+          },
+          "tiny:runs/cotrain/seed5/E/latest.pt": {
+            "successes": 7,
+            "episodes": 20,
+            "wilson95": [
+              0.18119182410108206,
+              0.5671457233147638
+            ]
+          }
+        }
+      },
+      "paired": {
+        "tiny:runs/cotrain/seed5/A/latest.pt vs tiny:runs/cotrain/seed5/V/latest.pt": {
+          "arm_a": "tiny:runs/cotrain/seed5/A/latest.pt",
+          "arm_b": "tiny:runs/cotrain/seed5/V/latest.pt",
+          "table": {
+            "both_succeed": 136,
+            "only_a": 8,
+            "only_b": 41,
+            "both_fail": 15
+          },
+          "complete_pairs": 200,
+          "incomplete_pairs": 0,
+          "rate_difference_a_minus_b": -0.165,
+          "paired_normal95": [
+            -0.2298385873694076,
+            -0.10016141263059242
+          ],
+          "per_task": {
+            "8": {
+              "both_succeed": 12,
+              "only_a": 1,
+              "only_b": 6,
+              "both_fail": 1
+            },
+            "6": {
+              "both_succeed": 20,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "0": {
+              "both_succeed": 13,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 6
+            },
+            "5": {
+              "both_succeed": 5,
+              "only_a": 3,
+              "only_b": 9,
+              "both_fail": 3
+            },
+            "7": {
+              "both_succeed": 19,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 0
+            },
+            "2": {
+              "both_succeed": 18,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 1
+            },
+            "3": {
+              "both_succeed": 19,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 0
+            },
+            "1": {
+              "both_succeed": 17,
+              "only_a": 0,
+              "only_b": 3,
+              "both_fail": 0
+            },
+            "4": {
+              "both_succeed": 5,
+              "only_a": 2,
+              "only_b": 11,
+              "both_fail": 2
+            },
+            "9": {
+              "both_succeed": 8,
+              "only_a": 2,
+              "only_b": 8,
+              "both_fail": 2
+            }
+          },
+          "mcnemar_exact_p": 1.9646537765538596e-06,
+          "seed_averaged": {
+            "complete_starts": 200,
+            "incomplete_starts": 0,
+            "rate_difference_a_minus_b": -0.165,
+            "cluster_robust95": [
+              -0.2281520971023216,
+              -0.10184790289767844
+            ]
+          },
+          "equal_task_effect": {
+            "complete_starts": 200,
+            "equal_task_mean": -0.165,
+            "paired95": [
+              -0.2281520971023216,
+              -0.10184790289767844
+            ]
+          }
+        },
+        "tiny:runs/cotrain/seed5/A/latest.pt vs tiny:runs/cotrain/seed5/E/latest.pt": {
+          "arm_a": "tiny:runs/cotrain/seed5/A/latest.pt",
+          "arm_b": "tiny:runs/cotrain/seed5/E/latest.pt",
+          "table": {
+            "both_succeed": 127,
+            "only_a": 17,
+            "only_b": 23,
+            "both_fail": 33
+          },
+          "complete_pairs": 200,
+          "incomplete_pairs": 0,
+          "rate_difference_a_minus_b": -0.03,
+          "paired_normal95": [
+            -0.09199621320904453,
+            0.03199621320904452
+          ],
+          "per_task": {
+            "8": {
+              "both_succeed": 10,
+              "only_a": 3,
+              "only_b": 3,
+              "both_fail": 4
+            },
+            "6": {
+              "both_succeed": 20,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "0": {
+              "both_succeed": 11,
+              "only_a": 2,
+              "only_b": 3,
+              "both_fail": 4
+            },
+            "5": {
+              "both_succeed": 5,
+              "only_a": 3,
+              "only_b": 6,
+              "both_fail": 6
+            },
+            "7": {
+              "both_succeed": 18,
+              "only_a": 1,
+              "only_b": 1,
+              "both_fail": 0
+            },
+            "2": {
+              "both_succeed": 18,
+              "only_a": 0,
+              "only_b": 2,
+              "both_fail": 0
+            },
+            "3": {
+              "both_succeed": 19,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 1
+            },
+            "1": {
+              "both_succeed": 17,
+              "only_a": 0,
+              "only_b": 3,
+              "both_fail": 0
+            },
+            "4": {
+              "both_succeed": 3,
+              "only_a": 4,
+              "only_b": 4,
+              "both_fail": 9
+            },
+            "9": {
+              "both_succeed": 6,
+              "only_a": 4,
+              "only_b": 1,
+              "both_fail": 9
+            }
+          },
+          "mcnemar_exact_p": 0.42959050784338615,
+          "seed_averaged": {
+            "complete_starts": 200,
+            "incomplete_starts": 0,
+            "rate_difference_a_minus_b": -0.03,
+            "cluster_robust95": [
+              -0.09230600207633965,
+              0.03230600207633966
+            ]
+          },
+          "equal_task_effect": {
+            "complete_starts": 200,
+            "equal_task_mean": -0.03,
+            "paired95": [
+              -0.09230600207633965,
+              0.03230600207633966
+            ]
+          }
+        },
+        "tiny:runs/cotrain/seed5/V/latest.pt vs tiny:runs/cotrain/seed5/E/latest.pt": {
+          "arm_a": "tiny:runs/cotrain/seed5/V/latest.pt",
+          "arm_b": "tiny:runs/cotrain/seed5/E/latest.pt",
+          "table": {
+            "both_succeed": 143,
+            "only_a": 34,
+            "only_b": 7,
+            "both_fail": 16
+          },
+          "complete_pairs": 200,
+          "incomplete_pairs": 0,
+          "rate_difference_a_minus_b": 0.135,
+          "paired_normal95": [
+            0.07495333305623637,
+            0.19504666694376366
+          ],
+          "per_task": {
+            "8": {
+              "both_succeed": 12,
+              "only_a": 6,
+              "only_b": 1,
+              "both_fail": 1
+            },
+            "6": {
+              "both_succeed": 20,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "0": {
+              "both_succeed": 12,
+              "only_a": 2,
+              "only_b": 2,
+              "both_fail": 4
+            },
+            "5": {
+              "both_succeed": 9,
+              "only_a": 5,
+              "only_b": 2,
+              "both_fail": 4
+            },
+            "7": {
+              "both_succeed": 19,
+              "only_a": 1,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "2": {
+              "both_succeed": 19,
+              "only_a": 0,
+              "only_b": 1,
+              "both_fail": 0
+            },
+            "3": {
+              "both_succeed": 19,
+              "only_a": 1,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "1": {
+              "both_succeed": 20,
+              "only_a": 0,
+              "only_b": 0,
+              "both_fail": 0
+            },
+            "4": {
+              "both_succeed": 6,
+              "only_a": 10,
+              "only_b": 1,
+              "both_fail": 3
+            },
+            "9": {
+              "both_succeed": 7,
+              "only_a": 9,
+              "only_b": 0,
+              "both_fail": 4
+            }
+          },
+          "mcnemar_exact_p": 2.532080361561384e-05,
+          "seed_averaged": {
+            "complete_starts": 200,
+            "incomplete_starts": 0,
+            "rate_difference_a_minus_b": 0.135,
+            "cluster_robust95": [
+              0.07897329584075673,
+              0.19102670415924328
+            ]
+          },
+          "equal_task_effect": {
+            "complete_starts": 200,
+            "equal_task_mean": 0.135,
+            "paired95": [
+              0.07897329584075673,
+              0.19102670415924328
+            ]
+          }
+        }
+      },
+      "co_located_jobs": 200,
+      "settled_jobs_checked": 200,
+      "settled_mismatches": 0,
+      "modal_cost": 0.31526605735004337,
+      "per_replicate": {
+        "0": {
+          "noise_seed": 13719567375832735406,
+          "arms": {
+            "tiny:runs/cotrain/seed5/A/latest.pt": {
+              "successes": 144,
+              "episodes": 200,
+              "rate": 0.72,
+              "wilson95": [
+                0.6540769541334929,
+                0.7776311022605097
+              ],
+              "modal_cost": 0.10508868578334779
+            },
+            "tiny:runs/cotrain/seed5/V/latest.pt": {
+              "successes": 177,
+              "episodes": 200,
+              "rate": 0.885,
+              "wilson95": [
+                0.8333528310151243,
+                0.9221362676743804
+              ],
+              "modal_cost": 0.10508868578334779
+            },
+            "tiny:runs/cotrain/seed5/E/latest.pt": {
+              "successes": 150,
+              "episodes": 200,
+              "rate": 0.75,
+              "wilson95": [
+                0.6856590168795417,
+                0.8049183199318249
+              ],
+              "modal_cost": 0.10508868578334779
+            }
+          },
+          "per_task": {
+            "0": {
+              "task_text": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 13,
+                "episodes": 20,
+                "wilson95": [
+                  0.43285427668523624,
+                  0.818808175898918
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 14,
+                "episodes": 20,
+                "wilson95": [
+                  0.4810271816464765,
+                  0.8545227551323956
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 14,
+                "episodes": 20,
+                "wilson95": [
+                  0.4810271816464765,
+                  0.8545227551323956
+                ]
+              }
+            },
+            "1": {
+              "task_text": "pick up the black bowl next to the ramekin and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 17,
+                "episodes": 20,
+                "wilson95": [
+                  0.6395811352592431,
+                  0.9476312541037835
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 20,
+                "episodes": 20,
+                "wilson95": [
+                  0.8388748419471806,
+                  1.0
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 20,
+                "episodes": 20,
+                "wilson95": [
+                  0.8388748419471806,
+                  1.0
+                ]
+              }
+            },
+            "2": {
+              "task_text": "pick up the black bowl from table center and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 18,
+                "episodes": 20,
+                "wilson95": [
+                  0.6989663547715128,
+                  0.9721335187862319
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 19,
+                "episodes": 20,
+                "wilson95": [
+                  0.763868806553258,
+                  0.9911185511992047
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 20,
+                "episodes": 20,
+                "wilson95": [
+                  0.8388748419471806,
+                  1.0
+                ]
+              }
+            },
+            "3": {
+              "task_text": "pick up the black bowl on the cookie box and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 19,
+                "episodes": 20,
+                "wilson95": [
+                  0.763868806553258,
+                  0.9911185511992047
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 20,
+                "episodes": 20,
+                "wilson95": [
+                  0.8388748419471806,
+                  1.0
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 19,
+                "episodes": 20,
+                "wilson95": [
+                  0.763868806553258,
+                  0.9911185511992047
+                ]
+              }
+            },
+            "4": {
+              "task_text": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 7,
+                "episodes": 20,
+                "wilson95": [
+                  0.18119182410108206,
+                  0.5671457233147638
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 16,
+                "episodes": 20,
+                "wilson95": [
+                  0.5839825677481064,
+                  0.919342337420202
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 7,
+                "episodes": 20,
+                "wilson95": [
+                  0.18119182410108206,
+                  0.5671457233147638
+                ]
+              }
+            },
+            "5": {
+              "task_text": "pick up the black bowl on the ramekin and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 8,
+                "episodes": 20,
+                "wilson95": [
+                  0.21880653237281705,
+                  0.6134184992377469
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 14,
+                "episodes": 20,
+                "wilson95": [
+                  0.4810271816464765,
+                  0.8545227551323956
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 11,
+                "episodes": 20,
+                "wilson95": [
+                  0.34208534245034233,
+                  0.7418021417443759
+                ]
+              }
+            },
+            "6": {
+              "task_text": "pick up the black bowl next to the cookie box and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 20,
+                "episodes": 20,
+                "wilson95": [
+                  0.8388748419471806,
+                  1.0
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 20,
+                "episodes": 20,
+                "wilson95": [
+                  0.8388748419471806,
+                  1.0
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 20,
+                "episodes": 20,
+                "wilson95": [
+                  0.8388748419471806,
+                  1.0
+                ]
+              }
+            },
+            "7": {
+              "task_text": "pick up the black bowl on the stove and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 19,
+                "episodes": 20,
+                "wilson95": [
+                  0.763868806553258,
+                  0.9911185511992047
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 20,
+                "episodes": 20,
+                "wilson95": [
+                  0.8388748419471806,
+                  1.0
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 19,
+                "episodes": 20,
+                "wilson95": [
+                  0.763868806553258,
+                  0.9911185511992047
+                ]
+              }
+            },
+            "8": {
+              "task_text": "pick up the black bowl next to the plate and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 13,
+                "episodes": 20,
+                "wilson95": [
+                  0.43285427668523624,
+                  0.818808175898918
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 18,
+                "episodes": 20,
+                "wilson95": [
+                  0.6989663547715128,
+                  0.9721335187862319
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 13,
+                "episodes": 20,
+                "wilson95": [
+                  0.43285427668523624,
+                  0.818808175898918
+                ]
+              }
+            },
+            "9": {
+              "task_text": "pick up the black bowl on the wooden cabinet and place it on the plate",
+              "tiny:runs/cotrain/seed5/A/latest.pt": {
+                "successes": 10,
+                "episodes": 20,
+                "wilson95": [
+                  0.2992980081982123,
+                  0.7007019918017877
+                ]
+              },
+              "tiny:runs/cotrain/seed5/V/latest.pt": {
+                "successes": 16,
+                "episodes": 20,
+                "wilson95": [
+                  0.5839825677481064,
+                  0.919342337420202
+                ]
+              },
+              "tiny:runs/cotrain/seed5/E/latest.pt": {
+                "successes": 7,
+                "episodes": 20,
+                "wilson95": [
+                  0.18119182410108206,
+                  0.5671457233147638
+                ]
+              }
+            }
+          },
+          "paired": {
+            "tiny:runs/cotrain/seed5/A/latest.pt vs tiny:runs/cotrain/seed5/V/latest.pt": {
+              "arm_a": "tiny:runs/cotrain/seed5/A/latest.pt",
+              "arm_b": "tiny:runs/cotrain/seed5/V/latest.pt",
+              "table": {
+                "both_succeed": 136,
+                "only_a": 8,
+                "only_b": 41,
+                "both_fail": 15
+              },
+              "complete_pairs": 200,
+              "incomplete_pairs": 0,
+              "rate_difference_a_minus_b": -0.165,
+              "paired_normal95": [
+                -0.2298385873694076,
+                -0.10016141263059242
+              ],
+              "per_task": {
+                "8": {
+                  "both_succeed": 12,
+                  "only_a": 1,
+                  "only_b": 6,
+                  "both_fail": 1
+                },
+                "6": {
+                  "both_succeed": 20,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "0": {
+                  "both_succeed": 13,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 6
+                },
+                "5": {
+                  "both_succeed": 5,
+                  "only_a": 3,
+                  "only_b": 9,
+                  "both_fail": 3
+                },
+                "7": {
+                  "both_succeed": 19,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 0
+                },
+                "2": {
+                  "both_succeed": 18,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 1
+                },
+                "3": {
+                  "both_succeed": 19,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 0
+                },
+                "1": {
+                  "both_succeed": 17,
+                  "only_a": 0,
+                  "only_b": 3,
+                  "both_fail": 0
+                },
+                "4": {
+                  "both_succeed": 5,
+                  "only_a": 2,
+                  "only_b": 11,
+                  "both_fail": 2
+                },
+                "9": {
+                  "both_succeed": 8,
+                  "only_a": 2,
+                  "only_b": 8,
+                  "both_fail": 2
+                }
+              },
+              "mcnemar_exact_p": 1.9646537765538596e-06
+            },
+            "tiny:runs/cotrain/seed5/A/latest.pt vs tiny:runs/cotrain/seed5/E/latest.pt": {
+              "arm_a": "tiny:runs/cotrain/seed5/A/latest.pt",
+              "arm_b": "tiny:runs/cotrain/seed5/E/latest.pt",
+              "table": {
+                "both_succeed": 127,
+                "only_a": 17,
+                "only_b": 23,
+                "both_fail": 33
+              },
+              "complete_pairs": 200,
+              "incomplete_pairs": 0,
+              "rate_difference_a_minus_b": -0.03,
+              "paired_normal95": [
+                -0.09199621320904453,
+                0.03199621320904452
+              ],
+              "per_task": {
+                "8": {
+                  "both_succeed": 10,
+                  "only_a": 3,
+                  "only_b": 3,
+                  "both_fail": 4
+                },
+                "6": {
+                  "both_succeed": 20,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "0": {
+                  "both_succeed": 11,
+                  "only_a": 2,
+                  "only_b": 3,
+                  "both_fail": 4
+                },
+                "5": {
+                  "both_succeed": 5,
+                  "only_a": 3,
+                  "only_b": 6,
+                  "both_fail": 6
+                },
+                "7": {
+                  "both_succeed": 18,
+                  "only_a": 1,
+                  "only_b": 1,
+                  "both_fail": 0
+                },
+                "2": {
+                  "both_succeed": 18,
+                  "only_a": 0,
+                  "only_b": 2,
+                  "both_fail": 0
+                },
+                "3": {
+                  "both_succeed": 19,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 1
+                },
+                "1": {
+                  "both_succeed": 17,
+                  "only_a": 0,
+                  "only_b": 3,
+                  "both_fail": 0
+                },
+                "4": {
+                  "both_succeed": 3,
+                  "only_a": 4,
+                  "only_b": 4,
+                  "both_fail": 9
+                },
+                "9": {
+                  "both_succeed": 6,
+                  "only_a": 4,
+                  "only_b": 1,
+                  "both_fail": 9
+                }
+              },
+              "mcnemar_exact_p": 0.42959050784338615
+            },
+            "tiny:runs/cotrain/seed5/V/latest.pt vs tiny:runs/cotrain/seed5/E/latest.pt": {
+              "arm_a": "tiny:runs/cotrain/seed5/V/latest.pt",
+              "arm_b": "tiny:runs/cotrain/seed5/E/latest.pt",
+              "table": {
+                "both_succeed": 143,
+                "only_a": 34,
+                "only_b": 7,
+                "both_fail": 16
+              },
+              "complete_pairs": 200,
+              "incomplete_pairs": 0,
+              "rate_difference_a_minus_b": 0.135,
+              "paired_normal95": [
+                0.07495333305623637,
+                0.19504666694376366
+              ],
+              "per_task": {
+                "8": {
+                  "both_succeed": 12,
+                  "only_a": 6,
+                  "only_b": 1,
+                  "both_fail": 1
+                },
+                "6": {
+                  "both_succeed": 20,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "0": {
+                  "both_succeed": 12,
+                  "only_a": 2,
+                  "only_b": 2,
+                  "both_fail": 4
+                },
+                "5": {
+                  "both_succeed": 9,
+                  "only_a": 5,
+                  "only_b": 2,
+                  "both_fail": 4
+                },
+                "7": {
+                  "both_succeed": 19,
+                  "only_a": 1,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "2": {
+                  "both_succeed": 19,
+                  "only_a": 0,
+                  "only_b": 1,
+                  "both_fail": 0
+                },
+                "3": {
+                  "both_succeed": 19,
+                  "only_a": 1,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "1": {
+                  "both_succeed": 20,
+                  "only_a": 0,
+                  "only_b": 0,
+                  "both_fail": 0
+                },
+                "4": {
+                  "both_succeed": 6,
+                  "only_a": 10,
+                  "only_b": 1,
+                  "both_fail": 3
+                },
+                "9": {
+                  "both_succeed": 7,
+                  "only_a": 9,
+                  "only_b": 0,
+                  "both_fail": 4
+                }
+              },
+              "mcnemar_exact_p": 2.532080361561384e-05
+            }
+          },
+          "co_located_jobs": 200,
+          "settled_jobs_checked": 200,
+          "settled_mismatches": 0,
+          "modal_cost": 0.31526605735004337
+        }
+      }
+    }
+  },
+  "camera_shifts": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "forward": 0.0
+    },
+    {
+      "x": 0.061,
+      "y": 0.0,
+      "forward": 0.0
+    }
+  ],
+  "robustness_interaction": {
+    "tiny:runs/cotrain/seed5/A/latest.pt vs tiny:runs/cotrain/seed5/V/latest.pt": {
+      "0.061,0,0": {
+        "complete_starts": 100,
+        "equal_task_mean": -0.08,
+        "paired95": [
+          -0.19048869223188003,
+          0.03048869223188004
+        ]
+      }
+    },
+    "tiny:runs/cotrain/seed5/A/latest.pt vs tiny:runs/cotrain/seed5/E/latest.pt": {
+      "0.061,0,0": {
+        "complete_starts": 100,
+        "equal_task_mean": -5.551115123125783e-18,
+        "paired95": [
+          -0.09467699474177099,
+          0.09467699474177099
+        ]
+      }
+    },
+    "tiny:runs/cotrain/seed5/V/latest.pt vs tiny:runs/cotrain/seed5/E/latest.pt": {
+      "0.061,0,0": {
+        "complete_starts": 100,
+        "equal_task_mean": 0.08,
+        "paired95": [
+          -0.010528522208933314,
+          0.17052852220893333
+        ]
+      }
+    }
+  },
+  "camera_bundles_checked": 200,
+  "modal_cost": 0.4602196814958522,
+  "suite": "libero_spatial",
+  "noise_seed": 0,
+  "noise_replicates": 1,
+  "init_indices": []
+}
